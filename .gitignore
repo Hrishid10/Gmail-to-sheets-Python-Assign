@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+.venv/
+
+# Google credentials & tokens (DO NOT COMMIT)
+credentials/credentials.json
+credentials/token_gmail.pickle
+credentials/token_sheets.pickle
+
+# State file (prevents duplicates)
+state.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
